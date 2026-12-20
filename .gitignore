@@ -1,0 +1,12 @@
+# Review repository. Keep Unity assets and local project data out of Git.
+*
+!*/
+!/.gitignore
+!/README.md
+!/Assets/Editor/*.cs
+!/Assets/RenderTextures/JapaneseNingyoPlace.cs
+!/Assets/ScriptTable/Scripts/**/*.cs
+!/Assets/Scripts/**/*.cs
+/Assets/Scripts/Steam/SteamManager.cs
+/Assets/Scripts/Function/ClientNetworkTransform.cs
+/Assets/Scripts/URP/URPFxController.cs
